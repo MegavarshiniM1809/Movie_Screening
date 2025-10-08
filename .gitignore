@@ -1,0 +1,13 @@
+# Node
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+!server/.env.example
+!client/.env.example
+dist/
+.DS_Store
+.cache/
+.idea/
+.vscode/
